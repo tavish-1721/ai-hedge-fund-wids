@@ -6,3 +6,13 @@ pydantic>=2
 langchain>=0.3
 langchain-groq
 langchain-ollama
+# week 2
+pypdf
+rank_bm25
+fastembed
+# week 3
+mcp
+langchain-mcp-adapters
+feedparser
+# checking your work
+pytest
