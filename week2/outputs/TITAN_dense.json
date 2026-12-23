@@ -1,0 +1,67 @@
+{
+  "report": {
+    "ticker": "TITAN",
+    "stance": "bullish",
+    "confidence": 0.9,
+    "strengths": [
+      {
+        "claim": "Revenue from operations grew 45% YoY to \u20b987,584\u202fcr, driven by jewellery rebound and retail expansion.",
+        "page": 375
+      },
+      {
+        "claim": "The company maintains an AAA credit rating from ICRA, reflecting strong creditworthiness.",
+        "page": 422
+      },
+      {
+        "claim": "Management projects continued momentum in FY\u202f2026\u201127, citing enduring brand equity, premiumisation and disciplined cost management.",
+        "page": 173
+      },
+      {
+        "claim": "Profit before tax rose 50% to \u20b96,801\u202fcr, showing operating leverage despite higher input costs.",
+        "page": 375
+      }
+    ],
+    "risks": [
+      {
+        "claim": "Data\u2011privacy breach risk could lead to regulatory penalties and reputational damage.",
+        "page": 169
+      },
+      {
+        "claim": "Regulatory changes in consumer protection, taxation and foreign\u2011exchange rules may affect margins.",
+        "page": 169
+      },
+      {
+        "claim": "Geopolitical tensions, especially in West Asia, could disrupt supply chains and impact consumer sentiment.",
+        "page": 169
+      }
+    ],
+    "summary": "Titan posted a 45% jump in revenue to \u20b987,584\u202fcr and a 50% rise in profit before tax, underpinned by strong jewellery demand and retail expansion. The balance sheet remains solid with an AAA rating and active deleveraging, though cash fell due to debt repayments. Key risks include data\u2011privacy, regulatory shifts and geopolitical volatility, which management is actively mitigating. Overall, the growth trajectory and financial strength support a bullish outlook for FY\u202f2026\u201127."
+  },
+  "citation_problems": [],
+  "searches": [
+    {
+      "query": "revenue growth FY2023 FY2024 Titan annual report",
+      "ticker": "TITAN"
+    },
+    {
+      "query": "operating margin Titan FY2026",
+      "ticker": "TITAN"
+    },
+    {
+      "query": "balance sheet total debt Titan FY2026",
+      "ticker": "TITAN"
+    },
+    {
+      "query": "key risks Titan annual report 2025-26",
+      "ticker": "TITAN"
+    },
+    {
+      "query": "outlook FY2026 Titan management outlook",
+      "ticker": "TITAN"
+    },
+    {
+      "query": "future outlook Titan Company Limited",
+      "ticker": "TITAN"
+    }
+  ]
+}
